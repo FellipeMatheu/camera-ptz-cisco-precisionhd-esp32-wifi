@@ -1,0 +1,11 @@
+# Arquivos gerados pelo tracker
+pc/calibracao.json
+pc/*.onnx
+__pycache__/
+*.pyc
+
+# Saída de compilação da Arduino IDE
+build/
+*.bin
+*.elf
+*.map
